@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\viana\\source\\repos\\fase02b\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF128F15-76F8-4A72-85A1-F19B8D1379DE}|fase02b\\fase02b.csproj|c:\\users\\viana\\source\\repos\\fase02b\\fase02b\\transacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF128F15-76F8-4A72-85A1-F19B8D1379DE}|fase02b\\fase02b.csproj|solutionrelative:fase02b\\transacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF128F15-76F8-4A72-85A1-F19B8D1379DE}|fase02b\\fase02b.csproj|c:\\users\\viana\\source\\repos\\fase02b\\fase02b\\contabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF128F15-76F8-4A72-85A1-F19B8D1379DE}|fase02b\\fase02b.csproj|solutionrelative:fase02b\\contabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF128F15-76F8-4A72-85A1-F19B8D1379DE}|fase02b\\fase02b.csproj|c:\\users\\viana\\source\\repos\\fase02b\\fase02b\\banco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF128F15-76F8-4A72-85A1-F19B8D1379DE}|fase02b\\fase02b.csproj|solutionrelative:fase02b\\banco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF128F15-76F8-4A72-85A1-F19B8D1379DE}|fase02b\\fase02b.csproj|c:\\users\\viana\\source\\repos\\fase02b\\fase02b\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF128F15-76F8-4A72-85A1-F19B8D1379DE}|fase02b\\fase02b.csproj|solutionrelative:fase02b\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Transacao.cs",
+              "DocumentMoniker": "C:\\Users\\viana\\source\\repos\\fase02b\\fase02b\\Transacao.cs",
+              "RelativeDocumentMoniker": "fase02b\\Transacao.cs",
+              "ToolTip": "C:\\Users\\viana\\source\\repos\\fase02b\\fase02b\\Transacao.cs",
+              "RelativeToolTip": "fase02b\\Transacao.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T02:15:22.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContaBancaria.cs",
+              "DocumentMoniker": "C:\\Users\\viana\\source\\repos\\fase02b\\fase02b\\ContaBancaria.cs",
+              "RelativeDocumentMoniker": "fase02b\\ContaBancaria.cs",
+              "ToolTip": "C:\\Users\\viana\\source\\repos\\fase02b\\fase02b\\ContaBancaria.cs",
+              "RelativeToolTip": "fase02b\\ContaBancaria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T02:16:49.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Banco.cs",
+              "DocumentMoniker": "C:\\Users\\viana\\source\\repos\\fase02b\\fase02b\\Banco.cs",
+              "RelativeDocumentMoniker": "fase02b\\Banco.cs",
+              "ToolTip": "C:\\Users\\viana\\source\\repos\\fase02b\\fase02b\\Banco.cs",
+              "RelativeToolTip": "fase02b\\Banco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T02:16:11.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viana\\source\\repos\\fase02b\\fase02b\\Program.cs",
+              "RelativeDocumentMoniker": "fase02b\\Program.cs",
+              "ToolTip": "C:\\Users\\viana\\source\\repos\\fase02b\\fase02b\\Program.cs",
+              "RelativeToolTip": "fase02b\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T02:11:51.978Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

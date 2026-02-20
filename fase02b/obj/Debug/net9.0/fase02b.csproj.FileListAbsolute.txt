@@ -1,0 +1,14 @@
+C:\Users\viana\source\repos\fase02b\fase02b\bin\Debug\net9.0\fase02b.exe
+C:\Users\viana\source\repos\fase02b\fase02b\obj\Debug\net9.0\fase02b.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viana\source\repos\fase02b\fase02b\obj\Debug\net9.0\fase02b.AssemblyInfoInputs.cache
+C:\Users\viana\source\repos\fase02b\fase02b\obj\Debug\net9.0\fase02b.AssemblyInfo.cs
+C:\Users\viana\source\repos\fase02b\fase02b\obj\Debug\net9.0\fase02b.csproj.CoreCompileInputs.cache
+C:\Users\viana\source\repos\fase02b\fase02b\obj\Debug\net9.0\fase02b.dll
+C:\Users\viana\source\repos\fase02b\fase02b\obj\Debug\net9.0\refint\fase02b.dll
+C:\Users\viana\source\repos\fase02b\fase02b\obj\Debug\net9.0\fase02b.pdb
+C:\Users\viana\source\repos\fase02b\fase02b\bin\Debug\net9.0\fase02b.deps.json
+C:\Users\viana\source\repos\fase02b\fase02b\bin\Debug\net9.0\fase02b.runtimeconfig.json
+C:\Users\viana\source\repos\fase02b\fase02b\bin\Debug\net9.0\fase02b.dll
+C:\Users\viana\source\repos\fase02b\fase02b\bin\Debug\net9.0\fase02b.pdb
+C:\Users\viana\source\repos\fase02b\fase02b\obj\Debug\net9.0\fase02b.genruntimeconfig.cache
+C:\Users\viana\source\repos\fase02b\fase02b\obj\Debug\net9.0\ref\fase02b.dll
